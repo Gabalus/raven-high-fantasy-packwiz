@@ -1,0 +1,9 @@
+name = "Yet Another Memory Optimization"
+filename = "yammo-1.0.6.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/7372/662/yammo-1.0.6.jar"
+hash-format = "sha256"
+hash = "8406cb67081fe284f50828e86c22bd277749b3ef3542aed6279ef34a1de73458"
+mode = "url"

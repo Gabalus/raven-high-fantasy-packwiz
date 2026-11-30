@@ -1,11 +1,11 @@
 name = "Raven High Fantasy"
-version = "git-497664f7ac74aa3fb2cc-92c80dabd5"
+version = "github-3c3291bc240468cb"
 pack-format = "packwiz:1.1.0"
 
 [index]
-file = "index-git-497664f7ac74aa3fb2cc-92c80dabd5.toml"
+file = "index-github-3c3291bc240468cb.toml"
 hash-format = "sha256"
-hash = "34ffe2cd0367a7dc1e033840f9f704ef6d178e612f8de6cf39f4d5e8565693c0"
+hash = "7ee2da49a73e851506bc3fdcb3089652cd77a3e9ed7b044be1a820682ffd4ce2"
 
 [versions]
 minecraft = "1.21.1"
