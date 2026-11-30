@@ -1,0 +1,9 @@
+name = "whathitme-neoforge-1.21.1-1.3.0.jar"
+filename = "whathitme-neoforge-1.21.1-1.3.0.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9742/629/whathitme-neoforge-1.21.1-1.3.0.jar"
+hash-format = "sha256"
+hash = "2d6f31607f8aee8554b7edc2772e1111614a958627a5fa4bd7cdd1175bcb510a"
+mode = "url"

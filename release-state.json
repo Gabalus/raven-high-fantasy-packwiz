@@ -1,0 +1,24 @@
+{
+  "version": "git-497664f7ac74aa3fb2cc-92c80dabd5",
+  "mods": [
+    {
+      "name": "raven_orb_interface-1.5.7.jar",
+      "side": "client",
+      "sha256": "6eb0c1e5ad398cb52b4aca6d207bef237ec269cda39c5ef4269a5565b301b11c",
+      "url": "https://gabalus.github.io/raven-high-fantasy-packwiz/packwiz/objects/6eb0c1e5ad398cb52b4aca6d207bef237ec269cda39c5ef4269a5565b301b11c.toml"
+    },
+    {
+      "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
+      "side": "both",
+      "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar"
+    },
+    {
+      "name": "whathitme-neoforge-1.21.1-1.3.0.jar",
+      "side": "both",
+      "sha256": "2d6f31607f8aee8554b7edc2772e1111614a958627a5fa4bd7cdd1175bcb510a",
+      "url": "https://edge.forgecdn.net/files/9742/629/whathitme-neoforge-1.21.1-1.3.0.jar"
+    }
+  ],
+  "files": []
+}

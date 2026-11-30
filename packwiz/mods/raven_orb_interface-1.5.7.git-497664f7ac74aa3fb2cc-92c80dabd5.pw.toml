@@ -1,0 +1,9 @@
+name = "raven_orb_interface-1.5.7.jar"
+filename = "raven_orb_interface-1.5.7.jar"
+side = "client"
+
+[download]
+url = "https://gabalus.github.io/raven-high-fantasy-packwiz/packwiz/objects/6eb0c1e5ad398cb52b4aca6d207bef237ec269cda39c5ef4269a5565b301b11c.toml"
+hash-format = "sha256"
+hash = "6eb0c1e5ad398cb52b4aca6d207bef237ec269cda39c5ef4269a5565b301b11c"
+mode = "url"

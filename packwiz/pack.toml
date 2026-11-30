@@ -1,0 +1,12 @@
+name = "Raven High Fantasy"
+version = "git-497664f7ac74aa3fb2cc-92c80dabd5"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index-git-497664f7ac74aa3fb2cc-92c80dabd5.toml"
+hash-format = "sha256"
+hash = "34ffe2cd0367a7dc1e033840f9f704ef6d178e612f8de6cf39f4d5e8565693c0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"
