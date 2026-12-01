@@ -1,5 +1,5 @@
 {
-  "version": "github-3c3291bc240468cb",
+  "version": "github-9d2d95f919cf9283",
   "mods": [
     {
       "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
@@ -21,7 +21,7 @@
     },
     {
       "name": "yammo-1.0.6.jar",
-      "side": "client",
+      "side": "both",
       "sha256": "8406cb67081fe284f50828e86c22bd277749b3ef3542aed6279ef34a1de73458",
       "url": "https://edge.forgecdn.net/files/7372/662/yammo-1.0.6.jar"
     }
