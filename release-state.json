@@ -1,5 +1,5 @@
 {
-  "version": "github-9d2d95f919cf9283",
+  "version": "github-21b4c60fb4629ca4",
   "mods": [
     {
       "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
@@ -14,10 +14,10 @@
       "url": "https://edge.forgecdn.net/files/9742/629/whathitme-neoforge-1.21.1-1.3.0.jar"
     },
     {
-      "name": "raven_orb_interface-1.5.7.jar",
+      "name": "raven_orb_interface-1.5.8.jar",
       "side": "client",
-      "sha256": "6eb0c1e5ad398cb52b4aca6d207bef237ec269cda39c5ef4269a5565b301b11c",
-      "url": "https://gabalus.github.io/raven-high-fantasy-packwiz/packwiz/objects/6eb0c1e5ad398cb52b4aca6d207bef237ec269cda39c5ef4269a5565b301b11c.toml"
+      "sha256": "e223b2bc10c308ad86377cbf4d72ad8b631dff06380b40da69ad03c87622ed9a",
+      "url": "https://gabalus.github.io/raven-high-fantasy-packwiz/packwiz/objects/e223b2bc10c308ad86377cbf4d72ad8b631dff06380b40da69ad03c87622ed9a.toml"
     },
     {
       "name": "yammo-1.0.6.jar",
